@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(204, 201, 201);
+    margin: 0;
+}
+
+h1, h4{
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(37, 36, 36);
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 60px;
+    margin: 0 0 15px 0;
+}
+
+h4 {
+    font-size: 20px;
+    color: rgb(79, 78, 78);
+    margin: 0;
+}
+
+#header{
+    margin-top: 80px;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#app{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#buttons-div {
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Ocultar input original */
+#choose-file-button {
+    display: none;
+}
+
+/* Botones */
+#choose-button,
+#download-button {
+    width: 220px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Botón de selección */
+#choose-button {
+    background-color: rgb(37, 36, 36);
+    color: white;
+}
+
+#choose-button:hover {
+    background-color: rgb(79, 78, 78);
+}
+
+/* Botón de descarga */
+#download-button {
+    background-color: rgb(40, 130, 80);
+    color: white;
+}
+
+#download-button:hover:not(:disabled) {
+    background-color: rgb(25, 100, 60);
+}
+
+#download-button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+/* Nombre del archivo */
+#file-name {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: rgb(79, 78, 78);
+    max-width: 300px;
+    overflow-wrap: anywhere;
+    text-align: center;
+}
